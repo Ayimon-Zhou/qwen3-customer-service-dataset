@@ -55,3 +55,4 @@ template: qwen3
 ## 校验文件
 
 `checksums.json` 列出发布文件的 SHA-256 和字节数，可用于核验下载完整性。
+
