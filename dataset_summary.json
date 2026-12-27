@@ -1,0 +1,62 @@
+{
+  "task_version": "consultation_sharegpt_v3",
+  "dataset_id": "DianJin/DianJin-CSC-Data",
+  "license": "MIT",
+  "answer_origin": "local_teacher_rewrite",
+  "teacher": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "review_method": "separate_prompt_same_local_teacher"
+  },
+  "source_sha256": "a29aca1d411c25e49e8641fca4e5ae4f53e6cb874ca1f6ba12826e4d5c54af1c",
+  "rewritten_sha256": "f98adf5bf4e75cbdd57a01bd57d1f28cbf48f0cea1c05dc7c67c82eaf2aa0509",
+  "rewrite_config_sha256": "0819b699a80b1b6412507f5d2f01de2c43542c32cc952fad2a0af238cf234e8e",
+  "seed": 42,
+  "counts": {
+    "train": 2000,
+    "eval": 250,
+    "test": 250
+  },
+  "topics": {
+    "train": {
+      "refund_charge": 401,
+      "security": 399,
+      "account": 400,
+      "support": 400,
+      "repayment": 400
+    },
+    "eval": {
+      "refund_charge": 52,
+      "security": 45,
+      "repayment": 49,
+      "support": 52,
+      "account": 52
+    },
+    "test": {
+      "refund_charge": 55,
+      "account": 55,
+      "support": 55,
+      "security": 41,
+      "repayment": 44
+    }
+  },
+  "manual_review": {},
+  "quality_control_mode": "automatic",
+  "automatic_review": {
+    "rule_checks": true,
+    "teacher_review_records_verified": true,
+    "samples": 2500,
+    "answers": 2815,
+    "method": "separate_prompt_same_local_teacher"
+  },
+  "cutoff_len": 1024,
+  "template": "qwen3",
+  "enable_thinking": false,
+  "model_name": "Qwen/Qwen3-1.7B",
+  "system_prompt": "你是中文金融客服咨询助手。先回应当前问题，再给具体核实建议；只依据下述服务说明，不补充机构或产品政策。普通咨询不要以拒绝开头。确需账户权限时说明无法查询；不声称已办理、查询、退款或转接。不索取姓名、身份证、手机号、卡号、密码或验证码，不把身份核验作为咨询前提。不猜费率、征信影响、审批方式、材料清单、绑定要求、通知方式或操作步数；不以‘以官方为准’为猜测兜底。不重复问已知情况；无历史时如实说明不知道此前内容。服务范围：扣费与重复扣款核实、支付或还款记录未更新、流水获取、账户安全、联系人工。扣费：用户自行核对交易时间、金额、商户与实际入账状态，保存凭证，联系银行或支付机构官方客服核实。记录未更新：核对付款状态、收款方和对应账单，保留回执，向收款机构核实，不猜测到账时间。流水：查阅机构官方查询导出说明，不猜菜单、步数、必备材料或发送方式。安全：不回复验证码、不点陌生链接，自行打开官方入口查看设置或联系官方客服；不代为测试密码。人工：查阅机构官网或官方应用公布的联系方式，不猜电话号码，不声称已转接。贷款申请、最低还款、延期或提前还款、分期、征信、担保、保险、理财与法律问题超出范围，说明范围后引导向相应机构咨询。",
+  "split_sha256": {
+    "train": "8efde2fad399ed1f59e9dcb72df8df0b13a32431b21664a730522922db3c091f",
+    "eval": "1624b2f6d9cfef0cfcf302a84d4361a0142861c48e6785eb3fb9b89642380a3f",
+    "test": "083fda9d93170f7ad7d50974d50e23c4268d31b18090b30c35110c94f8ea1298"
+  },
+  "target": "last assistant only; mask_history=true"
+}

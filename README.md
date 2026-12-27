@@ -1,6 +1,6 @@
 # Qwen3 客服微调数据集
 
-本仓库提供《大语言模型本地部署与微调实战》第15章 15.2、15.3 和 15.4 使用的客服数据与评估案例。15.2 的魔塔社区云 Lab GUI 实验和 15.3 的本地 LLaMA Factory 代码实验使用同一套训练、验证和测试数据。15.4 使用本仓库中的应用评估案例。
+本仓库提供《大语言模型本地部署与微调实战》第15章 Qwen3 客服微调与本地应用使用的数据和评估案例。15.2 的 LLaMA Factory 本地代码实验使用本仓库中的训练、验证和测试数据。15.3 的本地客服应用使用本仓库中的应用评估案例。
 
 ## 数据文件
 
@@ -10,9 +10,12 @@
 | `customer_service_eval.json` | 训练过程评估 | 250 条 |
 | `customer_service_test.json` | 独立测试 | 250 条 |
 | `dataset_info.json` | LLaMA Factory ShareGPT 数据集注册 | 3 个数据集定义 |
+| `dataset_summary.json` | 数据划分、系统提示与文件哈希摘要，供训练产物登记校验 | — |
 | `evaluation/comparison_eval.json` | 基础模型与适配器回答对比 | 4 个案例 |
-| `evaluation/app_eval.json` | 15.4 客服应用多轮评估 | 4 个场景、8 轮问题 |
+| `evaluation/app_eval.json` | 15.3 客服应用多轮评估 | 4 个场景、8 轮问题 |
 | `application/demo_questions.json` | 界面演示问题 | 9 个场景记录 |
+
+`dataset_summary.json` 记录与适配器登记脚本对应的任务版本、系统提示、自动检查状态和三个数据文件哈希；其中教师模型使用仓库标识，不包含本机绝对路径。克隆仓库时，`.gitattributes` 保持 JSON 文件为 LF 行尾，使哈希校验在 Windows 上保持一致。
 
 训练、评估和测试集为从公开客服问题整理并按对话格式处理的教学数据。客服答复为本地教师模型生成并通过规则与模型审核流程处理，元数据中的 `answer_origin` 标记为 `local_teacher_rewrite`。模型生成答复仅用于微调教学和行为观察，不构成金融业务政策或专业建议。
 
