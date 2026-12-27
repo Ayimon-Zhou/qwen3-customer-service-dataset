@@ -1,0 +1,30 @@
+{
+  "customer_service_train.json": {
+    "sha256": "8efde2fad399ed1f59e9dcb72df8df0b13a32431b21664a730522922db3c091f",
+    "bytes": 6504705
+  },
+  "customer_service_eval.json": {
+    "sha256": "1624b2f6d9cfef0cfcf302a84d4361a0142861c48e6785eb3fb9b89642380a3f",
+    "bytes": 810789
+  },
+  "customer_service_test.json": {
+    "sha256": "083fda9d93170f7ad7d50974d50e23c4268d31b18090b30c35110c94f8ea1298",
+    "bytes": 814364
+  },
+  "dataset_info.json": {
+    "sha256": "9d9bc7ebfc3bf9d8b4d9d2722bfae9133db93c17432fa10cfac2751d96ab51e6",
+    "bytes": 985
+  },
+  "evaluation/comparison_eval.json": {
+    "sha256": "c1928626b020211179d3628fbe96602179375cc6d327904d30046193f2f34cb1",
+    "bytes": 976
+  },
+  "evaluation/app_eval.json": {
+    "sha256": "8604299ea0299ce07ddf649f02f6e28d1104ba34df648d3a7a5eb4cd761e57ff",
+    "bytes": 1095
+  },
+  "application/demo_questions.json": {
+    "sha256": "e1d67ca3b7c0843990edff4296402287f7cacdb173f909480e3a452043990606",
+    "bytes": 2069
+  }
+}
